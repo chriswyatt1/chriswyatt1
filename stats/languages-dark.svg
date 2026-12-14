@@ -1,33 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="348" viewBox="0 0 800 348" role="img" aria-labelledby="title desc">
 <title id="title">Languages I write</title>
-<desc id="desc">All time: Nextflow 49%, Perl 11%, R 8.3%, Python 8.1%, Dockerfile 8.0%, HTML 6.8%, Shell 2.4%, Other 6.1%; Last 3 months: Nextflow 44%, Perl 8.4%, R 9.0%, Python 20%, Dockerfile 2.0%, HTML 7.7%, Shell 4.4%, Other 4.2%</desc>
+<desc id="desc">All time: Nextflow 50%, Perl 11%, Python 8.7%, R 7.9%, Dockerfile 7.7%, HTML 6.6%, CSS 3.1%, Other 5.1%; Last 3 months: Nextflow 57%, Perl 5.3%, Python 21%, R 3.6%, Dockerfile 2.5%, HTML 5.7%, CSS 2.3%, Other 3.3%</desc>
 <style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}.t{font-size:16px;font-weight:600;fill:#f0f6fc}.h{font-size:13px;font-weight:600;fill:#f0f6fc}.s{font-size:12px;fill:#9198a1}.c{font-size:11px;fill:#9198a1}.l{font-size:13px;fill:#f0f6fc}.v{font-size:13px;fill:#9198a1;font-variant-numeric:tabular-nums}.g{stroke:#30363d;stroke-width:1;opacity:.6}</style>
 <rect x="0.5" y="0.5" width="799" height="347" rx="6" fill="#0d1117" stroke="#30363d"/>
 <text x="24" y="40" class="t">Languages I write</text>
-<text x="24" y="60" class="s">Share of my commits by language, across public repos · updated 7 Dec 2026</text>
+<text x="24" y="60" class="s">Share of my commits by language, across public repos · updated 14 Dec 2026</text>
 <text x="24" y="97" class="h">All time</text>
-<text x="776" y="97" class="s" text-anchor="end">1,449 commits · since 2020</text>
+<text x="776" y="97" class="s" text-anchor="end">1,513 commits · since 2020</text>
 <clipPath id="bar0"><rect x="24" y="106" width="752" height="14" rx="4"/></clipPath><g clip-path="url(#bar0)">
-<rect x="24.00" y="106" width="361.11" height="14" fill="#3987e5"/>
-<rect x="387.11" y="106" width="84.57" height="14" fill="#d95926"/>
-<rect x="473.68" y="106" width="60.97" height="14" fill="#199e70"/>
-<rect x="536.65" y="106" width="59.85" height="14" fill="#c98500"/>
-<rect x="598.50" y="106" width="58.68" height="14" fill="#d55181"/>
-<rect x="659.18" y="106" width="50.26" height="14" fill="#008300"/>
-<rect x="711.44" y="106" width="17.37" height="14" fill="#9085e9"/>
-<rect x="730.81" y="106" width="45.19" height="14" fill="#6b6a64"/>
+<rect x="24.00" y="106" width="368.17" height="14" fill="#3987e5"/>
+<rect x="394.17" y="106" width="80.99" height="14" fill="#d95926"/>
+<rect x="477.16" y="106" width="64.28" height="14" fill="#199e70"/>
+<rect x="543.44" y="106" width="58.48" height="14" fill="#c98500"/>
+<rect x="603.91" y="106" width="57.04" height="14" fill="#d55181"/>
+<rect x="662.96" y="106" width="48.74" height="14" fill="#008300"/>
+<rect x="713.70" y="106" width="22.85" height="14" fill="#9085e9"/>
+<rect x="738.55" y="106" width="37.45" height="14" fill="#6b6a64"/>
 </g>
 <text x="24" y="155" class="h">Last 3 months</text>
-<text x="776" y="155" class="s" text-anchor="end">99 commits</text>
+<text x="776" y="155" class="s" text-anchor="end">152 commits</text>
 <clipPath id="bar1"><rect x="24" y="164" width="752" height="14" rx="4"/></clipPath><g clip-path="url(#bar1)">
-<rect x="24.00" y="164" width="323.06" height="14" fill="#3987e5"/>
-<rect x="349.06" y="164" width="61.94" height="14" fill="#d95926"/>
-<rect x="412.99" y="164" width="66.62" height="14" fill="#199e70"/>
-<rect x="481.61" y="164" width="150.69" height="14" fill="#c98500"/>
-<rect x="634.30" y="164" width="14.93" height="14" fill="#d55181"/>
-<rect x="651.23" y="164" width="57.14" height="14" fill="#008300"/>
-<rect x="710.38" y="164" width="32.27" height="14" fill="#9085e9"/>
-<rect x="744.65" y="164" width="31.35" height="14" fill="#6b6a64"/>
+<rect x="24.00" y="164" width="417.86" height="14" fill="#3987e5"/>
+<rect x="443.86" y="164" width="39.15" height="14" fill="#d95926"/>
+<rect x="485.01" y="164" width="152.89" height="14" fill="#199e70"/>
+<rect x="639.90" y="164" width="26.29" height="14" fill="#c98500"/>
+<rect x="668.18" y="164" width="18.18" height="14" fill="#d55181"/>
+<rect x="688.36" y="164" width="42.39" height="14" fill="#008300"/>
+<rect x="732.75" y="164" width="16.97" height="14" fill="#9085e9"/>
+<rect x="751.72" y="164" width="24.28" height="14" fill="#6b6a64"/>
 </g>
 <text x="314.0" y="214" class="c" text-anchor="end">All time</text>
 <text x="384.0" y="214" class="c" text-anchor="end">3 months</text>
@@ -36,41 +36,41 @@
 <line x1="24.0" y1="246" x2="384.0" y2="246" class="g"/>
 <rect x="24.0" y="228" width="10" height="10" rx="2" fill="#3987e5"/>
 <text x="42.0" y="238" class="l">Nextflow</text>
-<text x="314.0" y="238" class="v" text-anchor="end">49%</text>
-<text x="384.0" y="238" class="v" text-anchor="end">44%</text>
+<text x="314.0" y="238" class="v" text-anchor="end">50%</text>
+<text x="384.0" y="238" class="v" text-anchor="end">57%</text>
 <line x1="24.0" y1="272" x2="384.0" y2="272" class="g"/>
 <rect x="24.0" y="254" width="10" height="10" rx="2" fill="#d95926"/>
 <text x="42.0" y="264" class="l">Perl</text>
 <text x="314.0" y="264" class="v" text-anchor="end">11%</text>
-<text x="384.0" y="264" class="v" text-anchor="end">8.4%</text>
+<text x="384.0" y="264" class="v" text-anchor="end">5.3%</text>
 <line x1="24.0" y1="298" x2="384.0" y2="298" class="g"/>
 <rect x="24.0" y="280" width="10" height="10" rx="2" fill="#199e70"/>
-<text x="42.0" y="290" class="l">R</text>
-<text x="314.0" y="290" class="v" text-anchor="end">8.3%</text>
-<text x="384.0" y="290" class="v" text-anchor="end">9.0%</text>
+<text x="42.0" y="290" class="l">Python</text>
+<text x="314.0" y="290" class="v" text-anchor="end">8.7%</text>
+<text x="384.0" y="290" class="v" text-anchor="end">21%</text>
 <line x1="24.0" y1="324" x2="384.0" y2="324" class="g"/>
 <rect x="24.0" y="306" width="10" height="10" rx="2" fill="#c98500"/>
-<text x="42.0" y="316" class="l">Python</text>
-<text x="314.0" y="316" class="v" text-anchor="end">8.1%</text>
-<text x="384.0" y="316" class="v" text-anchor="end">20%</text>
+<text x="42.0" y="316" class="l">R</text>
+<text x="314.0" y="316" class="v" text-anchor="end">7.9%</text>
+<text x="384.0" y="316" class="v" text-anchor="end">3.6%</text>
 <line x1="416.0" y1="246" x2="776.0" y2="246" class="g"/>
 <rect x="416.0" y="228" width="10" height="10" rx="2" fill="#d55181"/>
 <text x="434.0" y="238" class="l">Dockerfile</text>
-<text x="706.0" y="238" class="v" text-anchor="end">8.0%</text>
-<text x="776.0" y="238" class="v" text-anchor="end">2.0%</text>
+<text x="706.0" y="238" class="v" text-anchor="end">7.7%</text>
+<text x="776.0" y="238" class="v" text-anchor="end">2.5%</text>
 <line x1="416.0" y1="272" x2="776.0" y2="272" class="g"/>
 <rect x="416.0" y="254" width="10" height="10" rx="2" fill="#008300"/>
 <text x="434.0" y="264" class="l">HTML</text>
-<text x="706.0" y="264" class="v" text-anchor="end">6.8%</text>
-<text x="776.0" y="264" class="v" text-anchor="end">7.7%</text>
+<text x="706.0" y="264" class="v" text-anchor="end">6.6%</text>
+<text x="776.0" y="264" class="v" text-anchor="end">5.7%</text>
 <line x1="416.0" y1="298" x2="776.0" y2="298" class="g"/>
 <rect x="416.0" y="280" width="10" height="10" rx="2" fill="#9085e9"/>
-<text x="434.0" y="290" class="l">Shell</text>
-<text x="706.0" y="290" class="v" text-anchor="end">2.4%</text>
-<text x="776.0" y="290" class="v" text-anchor="end">4.4%</text>
+<text x="434.0" y="290" class="l">CSS</text>
+<text x="706.0" y="290" class="v" text-anchor="end">3.1%</text>
+<text x="776.0" y="290" class="v" text-anchor="end">2.3%</text>
 <line x1="416.0" y1="324" x2="776.0" y2="324" class="g"/>
 <rect x="416.0" y="306" width="10" height="10" rx="2" fill="#6b6a64"/>
 <text x="434.0" y="316" class="l">Other</text>
-<text x="706.0" y="316" class="v" text-anchor="end">6.1%</text>
-<text x="776.0" y="316" class="v" text-anchor="end">4.2%</text>
+<text x="706.0" y="316" class="v" text-anchor="end">5.1%</text>
+<text x="776.0" y="316" class="v" text-anchor="end">3.3%</text>
 </svg>
